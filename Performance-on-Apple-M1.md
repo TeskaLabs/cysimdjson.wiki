@@ -1,6 +1,5 @@
-# Performance on Apple M1 CPU
-
 This is a performance test results from execution run on [Apple M1](https://en.wikipedia.org/wiki/Apple_M1) CPU (MacBook Air from 20201).  
+The performance test verifies a speed of parsing of JSON in Python.
 
 
 _Note: `orjson` and `libev_simdjson` has been removed from a test because their installations failed._
