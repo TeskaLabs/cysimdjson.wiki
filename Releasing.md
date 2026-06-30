@@ -28,14 +28,8 @@ and ./cysimdjson/simdjson folder
 rm -rf dist build
 ```
 
-## 5) Create source distribution
 
-```
-python3 setup.py sdist
-```
-
-
-## 5) Create binary distributions
+## 5) Create source and binary distributions
 
 ```
 ./build-linux-release.sh
